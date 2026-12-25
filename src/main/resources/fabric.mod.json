@@ -1,0 +1,11 @@
+{
+  "schemaVersion": 1,
+  "id": "cosmeticos",
+  "version": "${version}",
+  "name": "Cosmeticos",
+  "description": "12 cosmeticos 3D y el aldeano Estilista.",
+  "license": "CC0-1.0",
+  "environment": "*",
+  "entrypoints": { "main": ["com.cosmeticos.CosmeticosMod"], "client": ["com.cosmeticos.CosmeticosCliente"] },
+  "depends": { "fabricloader": ">=0.16.0", "minecraft": "~1.21.1", "java": ">=21", "fabric-api": "*" }
+}

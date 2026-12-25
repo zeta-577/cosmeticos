@@ -1,0 +1,1 @@
+{"variants": {"facing=north": {"model": "cosmeticos:block/tocador", "y": 0}, "facing=east": {"model": "cosmeticos:block/tocador", "y": 90}, "facing=south": {"model": "cosmeticos:block/tocador", "y": 180}, "facing=west": {"model": "cosmeticos:block/tocador", "y": 270}}}

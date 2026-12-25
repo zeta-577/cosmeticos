@@ -1,0 +1,1 @@
+{"type": "minecraft:crafting_shaped", "pattern": [" G ", "WWW", "W W"], "key": {"G": {"item": "minecraft:glass_pane"}, "W": {"tag": "minecraft:planks"}}, "result": {"id": "cosmeticos:tocador", "count": 1}}
